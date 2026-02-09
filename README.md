@@ -1,0 +1,1 @@
+# lecura-assets
